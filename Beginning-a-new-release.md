@@ -1,9 +1,10 @@
 The following process is based on simplified variation of [A successful Git branching model
 ](https://nvie.com/posts/a-successful-git-branching-model/).
 
-Most work will be initiated from the `develop` branch (except hotfixes).
 
-When [starting work on a new feature](https://nvie.com/posts/a-successful-git-branching-model/#creating-a-feature-branch), create a new branch from develop for the work to take place. Then follow the steps from link above.
+## Development
+
+Most work will be initiated from the `develop` branch (except hotfixes).
 
 When working on a new release, work out of the `develop` branch then check-in completed work to the `master` branch and tag it as follows:
 
@@ -14,6 +15,12 @@ When working on a new release, work out of the `develop` branch then check-in co
 3. Tag the changes - `git tag -a 1.0.3`
 
 
-* See also [Working on a new release](https://nvie.com/posts/a-successful-git-branching-model/#release-branches), follow the steps below:
 
+## New Features
+
+When [starting work on a new feature](https://nvie.com/posts/a-successful-git-branching-model/#creating-a-feature-branch), create a new branch from develop for the work to take place. Then follow the steps from link above.
+
+## Additional Resources
+
+* See also [Working on a new release](https://nvie.com/posts/a-successful-git-branching-model/#release-branches), follow the steps below:* 
 * See also [Semantic branching model](https://dev-cafe.github.io/branching-model/) 
