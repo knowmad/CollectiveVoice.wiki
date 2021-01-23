@@ -10,7 +10,9 @@ When working on a new release, work out of the `develop` branch then check-in co
 
 1. Check-in edits - `git commit -a -m "Bumped version number to 1.0.3"`
 
-2. Merge back to master - `git checkout master`
+2. Merge back to master
+   1. `git checkout master`
+   2. `git merge --no-ff develop`
 
 3. Tag the changes - `git tag -a 1.0.3`
 
