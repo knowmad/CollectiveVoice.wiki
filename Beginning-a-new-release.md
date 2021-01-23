@@ -22,5 +22,5 @@ When [starting work on a new feature](https://nvie.com/posts/a-successful-git-br
 
 ## Additional Resources
 
-* See also [Working on a new release](https://nvie.com/posts/a-successful-git-branching-model/#release-branches), follow the steps below:* 
+* See also [Working on a new release](https://nvie.com/posts/a-successful-git-branching-model/#release-branches)
 * See also [Semantic branching model](https://dev-cafe.github.io/branching-model/) 
