@@ -6,9 +6,9 @@ The following process is based on simplified variation of [A successful Git bran
 
 Most work will be initiated from the `develop` branch (except hotfixes).
 
-When working on a new release, work out of the `develop` branch then check-in completed work to the `master` branch and tag it as follows:
+When working on a new release, work out of the `develop` branch then check-in completed work to the `main` branch and tag it as follows:
 
-1. Checkout - `git checkout master`
+1. Checkout - `git checkout main`
 
 2. Merge changes - `git merge --no-ff -m "Bumped version number to 1.0.3" develop`
 
