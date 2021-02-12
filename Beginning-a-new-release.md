@@ -6,13 +6,7 @@ The following process is based on simplified variation of [A successful Git bran
 
 Most work will be initiated from the `develop` branch (except hotfixes).
 
-When working on a new release, work out of the `develop` branch then check-in completed work to the `main` branch and tag it as follows:
-
-1. Checkout - `git checkout main`
-
-2. Merge changes - `git merge --no-ff -m "Bumped version number to 1.0.3" develop`
-
-3. Tag the changes - `git tag -a v1.0.3 -m "my version 1.0.3"`
+When working on a new release, work out of the `develop` branch then check-in completed work to the `main` branch. [See the workflow](https://github.com/knowmad/CollectiveVoice/wiki/Deployment-Steps)
 
 
 
