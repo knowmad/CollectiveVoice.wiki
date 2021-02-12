@@ -12,7 +12,7 @@ When working on a new release, work out of the `develop` branch then check-in co
 
 2. Merge changes - `git merge --no-ff -m "Bumped version number to 1.0.3" develop`
 
-3. Tag the changes - `git tag -a 1.0.3`
+3. Tag the changes - `git tag -a 1.0.3 -m "my version 1.0.3"`
 
 
 
