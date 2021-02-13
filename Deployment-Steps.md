@@ -17,8 +17,8 @@ _NB: This work should be done on the develop branch then merged back to main._
 
 5. Merge to main
     - `git checkout main`
-    - `git merge --no-ff -m "Bumped version number to 1.0.4" develop`
+    - `git merge --no-ff -m "Release version 1.0.5" develop`
 
-6. Tag - `git tag -a v1.0.4 -m "my version 1.0.4"`
+6. Tag the commit - `git tag v1.0.5`
 
 7. Push tag to remote - `git push --follow-tags`
