@@ -6,7 +6,7 @@ The following process is based on simplified variation of [A successful Git bran
 
 Most work will be initiated from the `develop` branch (except hotfixes).
 
-When working on a new release, work out of the `develop` branch then check-in completed work to the `main` branch. [See the workflow](https://github.com/knowmad/CollectiveVoice/wiki/Deployment-Steps)
+When working on a new release, work out of the `develop` branch then check-in completed work to the `main` branch. [See the Deployment Steps workflow](https://github.com/knowmad/CollectiveVoice/wiki/Deployment-Steps)
 
 
 
