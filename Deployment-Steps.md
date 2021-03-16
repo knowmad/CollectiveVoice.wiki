@@ -14,6 +14,7 @@ _NB: This work should be done on the develop branch then merged back to main._
     - README.md
 
 4. Commit edits
+    - `git commit -m'Prepare for new release'`
 
 5. Merge to main
     - `git checkout main`
