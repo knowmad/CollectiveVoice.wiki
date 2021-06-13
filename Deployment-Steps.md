@@ -18,8 +18,11 @@ _NB: This work should be done on the develop branch then merged back to main._
 
 5. Merge to main
     - `git checkout main`
-    - `git merge --no-ff --no-commit -m "Release version 1.0.5" develop`
+    - `git merge --no-ff --no-commit -m "Release version 1.x.x" develop`
 
-6. Tag the commit - `git tag v1.0.5`
+6. Review the changes then commit
+    - `git commit`
 
-7. Push tag to remote - `git push --follow-tags`
+7. Tag the commit - `git tag v1.x.x`
+
+8. Push tag to remote - `git push --follow-tags`
