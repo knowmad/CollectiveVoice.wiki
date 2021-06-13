@@ -5,7 +5,7 @@ _NB: This work should be done on the develop branch then merged back to main._
 1. Checkout `develop` branch
 
 2. Update version
-    - CV.lib (line 10 and line ~194)
+    - CV.lib (line 12 and line ~244)
     - Changes
 
 
