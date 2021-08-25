@@ -28,3 +28,7 @@ _NB: This work should be done on the develop branch then merged back to main._
 8. Push tag to remote - `git push --follow-tags`
 
 9. Create a release on github -> https://github.com/knowmad/CollectiveVoice/releases
+    - click "Draft New Release"
+    - set 'Tag version' to same as above, e.g., 'v1.x.x'
+    - create a 'Release title' that summarizes the release
+    - add notes from `Changes` files to the description of the release
