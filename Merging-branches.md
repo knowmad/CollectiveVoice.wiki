@@ -2,7 +2,7 @@
 
 ## Merge without fast-forward and review edits before commit (no-commit)
 
-`git merge --no-ff --no-commit -m "MERGE_COMMENT" develop`
+`git merge --no-ff --no-commit develop`
 
 ## Merge vs Rebase
 
